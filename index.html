@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pencarian Kode Pos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="container">
+    <h1>Pencarian Kode Pos Indonesia</h1>
+    <p class="subtitle">
+      Pilih Provinsi, Kabupaten/Kota, dan Kecamatan untuk menampilkan daftar
+      kode pos per kelurahan.
+    </p>
+
+    <section class="search-panel">
+      <div class="field-group">
+        <label for="provinceInput">Cari Provinsi</label>
+        <div id="provinceDropdown" class="searchable-select">
+          <input id="provinceInput" type="text" placeholder="Pilih atau cari provinsi..." autocomplete="off" />
+          <div id="provinceMenu" class="dropdown-menu"></div>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label for="regencyInput">Cari Kabupaten/Kota</label>
+        <div id="regencyDropdown" class="searchable-select is-disabled">
+          <input id="regencyInput" type="text" placeholder="Pilih provinsi terlebih dahulu" autocomplete="off" disabled />
+          <div id="regencyMenu" class="dropdown-menu"></div>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label for="districtInput">Cari Kecamatan</label>
+        <div id="districtDropdown" class="searchable-select is-disabled">
+          <input id="districtInput" type="text" placeholder="Pilih kabupaten/kota terlebih dahulu" autocomplete="off" disabled />
+          <div id="districtMenu" class="dropdown-menu"></div>
+        </div>
+      </div>
+
+      <button id="searchButton" disabled>Cari Kode POS</button>
+      <p id="statusMessage" class="status"></p>
+    </section>
+
+    <section>
+      <h2>Daftar Kode Pos</h2>
+      <div id="resultContainer" class="result-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
